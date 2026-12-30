@@ -1,0 +1,4 @@
+MUBARAK AI – Privacy Notice (Starter)
+இந்த prototype-ல் poster, text draft, prompt மற்றும் calculator உள்ளீடுகள் browser-லேயே செயலாக்கப்படுகின்றன. இந்த பதிப்பில் user accounts, cloud uploads, online payments அல்லது AI API இணைப்பு இல்லை.
+அந்த வசதிகள் பின்னர் சேர்க்கப்பட்டால், சேகரிக்கும் தரவு, நோக்கம், சேவை வழங்குநர்கள், சேமிப்பு காலம், நீக்குதல் முறை மற்றும் தொடர்பு விவரங்களைச் சேர்த்து இந்த அறிவிப்பை புதுப்பிக்க வேண்டும்.
+Contact: [உங்கள் support email-ஐ சேர்க்கவும்]
